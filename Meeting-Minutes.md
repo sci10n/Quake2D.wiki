@@ -15,5 +15,14 @@ How should the AI work
 
 ### Work technique 
 
-Pair programming?
-Weekly Meetings?
+Weekly meetings
+
+### Progress
+
+[] Component System
+[] Playable one player
+[] Playable two players
+[] Behavior trees
+[] Playable AI
+[] Extended AI
+[] Polish
