@@ -5,11 +5,15 @@ What type of game?
 
 ### Game Mechanics
 
-* 2 player
-* Grid based levels
-* Tile rendering
 * 2D Physics
 * Projectile weapons
+* Arena Pickups
+
+### Design decisions 
+
+* Grid based
+* Tiled rendering
+* Nominalistic component-system
 
 ### AI 
 
@@ -18,8 +22,8 @@ What type of game?
   * Hunting
   * Idling
 * Pathfinding
-  * A*
-  * Thread adaption
+  * Smart A* (IDA*?)
+  * Threat adaption
 
 ### Work technique 
 
@@ -29,9 +33,14 @@ Check list
 ### Progress
 
 - [ ] Component System
+  - [ ] Player Navigation
+  - [ ] Weapon support
+  - [ ] Pickups
 - [ ] Playable one player
-- [ ] Playable two players
+- [ ] Pathfinding
 - [ ] Behavior trees
-- [ ] Playable AI
+- [ ] Playable AI ( Can beat player with rate of 0.5 )
 - [ ] Extended AI
+  - [ ] Reinforcement learning
 - [ ] Polish
+  - [ ] Sound design
